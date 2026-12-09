@@ -13,7 +13,7 @@ A seven segment chip
 
 ## How to test
 
-Explain how to use your project
+add input and the output will be seven segment
 
 ## External hardware
 
